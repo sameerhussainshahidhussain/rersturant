@@ -33,7 +33,7 @@ let light =document.getElementById('light1')
 let card2 = document.getElementById('card2')
 let navbar = document.getElementById('navv')
 let logo = document.getElementById('logo')
-let card = document.getElementById('navlink')
+
 let card3 = document.getElementById('card3')
 let card4 = document.getElementById('card4')
 let card5 = document.getElementById('card5')
@@ -56,8 +56,9 @@ card3.style.color = "black"
 card4.style.color = "black"
 card7.style.color = "black"
 card5.style.color = "black"
+hamburger.style.color ="black"
 card6.style.color = "black"
-logo.style.color = "black"
+logo.style.color ="black"
 navbar.style.backgroundColor ="white"
 footer.style.backgroundColor ="white"
 footer.style.color ="black"
@@ -157,7 +158,7 @@ card3.addEventListener("mouseleave", function() {
 
 
 
-})
+ })
 
 dark.addEventListener('click' , function (){
 light.style.display = 'block'
@@ -169,6 +170,7 @@ card4.style.color = "white"
 card7.style.color = "white"
 card5.style.color = "white"
 card6.style.color = "white"
+hamburger.style.color ="white"
 logo.style.color ="white"
 navbar.style.backgroundColor ="black"
 footer.style.backgroundColor ="black"
@@ -267,12 +269,15 @@ card3.addEventListener("mouseleave", function() {
     card3.style.color = "white";    
 })
 
+
 })
 let hamburger = document.querySelector('.hamburger')
 let navlink = document.querySelector('.navlinkaa')
 hamburger.addEventListener('click' , function(){
    navlink.classList.toggle('watch')
   })
+
+
 var users = [
     {
         "name" : "McCafé",

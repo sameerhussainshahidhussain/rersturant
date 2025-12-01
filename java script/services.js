@@ -70,95 +70,95 @@ change6.style.color ="black"
 change.style.color ="black"
 sam3.style.color = "black"
 change.addEventListener("mouseenter", function() {
-  change.style.color = "#FFD700";
+    change.style.color = "#FFD700";
 });
 
 change.addEventListener("mouseleave", function() {
-  change.style.color = "black";    
+    change.style.color = "black";    
 })
 change2.addEventListener("mouseenter", function() {
-  change2.style.color = "#FFD700";
+    change2.style.color = "#FFD700";
 });
 
 change2.addEventListener("mouseleave", function() {
-  change2.style.color = "black";    
+    change2.style.color = "black";    
 })
 change3.addEventListener("mouseenter", function() {
-  change3.style.color = "#FFD700";
+    change3.style.color = "#FFD700";
 });
 
 change3.addEventListener("mouseleave", function() {
-  change3.style.color = "black";    
+    change3.style.color = "black";    
 })
 change4.addEventListener("mouseenter", function() {
-  change4.style.color = "#FFD700";
+    change4.style.color = "#FFD700";
 });
 
 change4.addEventListener("mouseleave", function() {
-  change4.style.color = "black";    
+    change4.style.color = "black";    
 })
 change5.addEventListener("mouseenter", function() {
-  change5.style.color = "#FFD700";
+    change5.style.color = "#FFD700";
 });
 
 change5.addEventListener("mouseleave", function() {
-  change5.style.color = "black";    
+    change5.style.color = "black";    
 })
 change6.addEventListener("mouseenter", function() {
-  change6.style.color = "#FFD700";
+    change6.style.color = "#FFD700";
 });
 
 change6.addEventListener("mouseleave", function() {
-  change6.style.color = "black";    
+    change6.style.color = "black";    
 })
 
 
 card2.addEventListener("mouseenter", function() {
-  card2.style.color = "#FFD700";
+    card2.style.color = "#FFD700";
 });
 
 card2.addEventListener("mouseleave", function() {
-  card2.style.color = "black";    
+    card2.style.color = "black";    
 })
 card4.addEventListener("mouseenter", function() {
-  card4.style.color = "#FFD700";
+    card4.style.color = "#FFD700";
 });
 
 card4.addEventListener("mouseleave", function() {
-  card4.style.color = "black";    
+    card4.style.color = "black";    
 })
 card5.addEventListener("mouseenter", function() {
-  card5.style.color = "#FFD700";
+    card5.style.color = "#FFD700";
 });
 
 card5.addEventListener("mouseleave", function() {
-  card5.style.color = "black";    
+    card5.style.color = "black";    
 })
 card6.addEventListener("mouseenter", function() {
-  card6.style.color = "#FFD700";
+    card6.style.color = "#FFD700";
 });
 
 card6.addEventListener("mouseleave", function() {
-  card6.style.color = "black";    
+    card6.style.color = "black";    
 })
 card7.addEventListener("mouseenter", function() {
-  card7.style.color = "#FFD700";
+    card7.style.color = "#FFD700";
 });
 
 card7.addEventListener("mouseleave", function() {
-  card7.style.color = "black";    
+    card7.style.color = "black";    
 })
 card3.addEventListener("mouseenter", function() {
-  card3.style.color = "#FFD700";
+    card3.style.color = "#FFD700";
 });
 
 card3.addEventListener("mouseleave", function() {
-  card3.style.color = "black";    
+    card3.style.color = "black";    
 })
 
 
 
-})
+ })
 
 dark.addEventListener('click' , function (){
 light.style.display = 'block'
@@ -183,90 +183,90 @@ change6.style.color ="white"
 change.style.color  ="white"
 sam3.style.color = "white"
 change.addEventListener("mouseenter", function() {
-  change.style.color = "#FFD700";
+    change.style.color = "#FFD700";
 });
 
 change.addEventListener("mouseleave", function() {
-  change.style.color = "white";    
+    change.style.color = "white";    
 })
 change2.addEventListener("mouseenter", function() {
-  change2.style.color = "#FFD700";
+    change2.style.color = "#FFD700";
 });
 
 change2.addEventListener("mouseleave", function() {
-  change2.style.color = "white";    
+    change2.style.color = "white";    
 })
 change3.addEventListener("mouseenter", function() {
-  change3.style.color = "#FFD700";
+    change3.style.color = "#FFD700";
 });
 
 change3.addEventListener("mouseleave", function() {
-  change3.style.color = "white";    
+    change3.style.color = "white";    
 })
 change4.addEventListener("mouseenter", function() {
-  change4.style.color = "#FFD700";
+    change4.style.color = "#FFD700";
 });
 
 change4.addEventListener("mouseleave", function() {
-  change4.style.color = "white";    
+    change4.style.color = "white";    
 })
 change5.addEventListener("mouseenter", function() {
-  change5.style.color = "#FFD700";
+    change5.style.color = "#FFD700";
 });
 
 change5.addEventListener("mouseleave", function() {
-  change5.style.color = "white";    
+    change5.style.color = "white";    
 })
 change6.addEventListener("mouseenter", function() {
-  change6.style.color = "#FFD700";
+    change6.style.color = "#FFD700";
 });
 
 change6.addEventListener("mouseleave", function() {
-  change6.style.color = "white";    
+    change6.style.color = "white";    
 })
 
 
 card2.addEventListener("mouseenter", function() {
-  card2.style.color = "#FFD700";
+    card2.style.color = "#FFD700";
 });
 
 card2.addEventListener("mouseleave", function() {
-  card2.style.color = "white";    
+    card2.style.color = "white";    
 })
 card4.addEventListener("mouseenter", function() {
-  card4.style.color = "#FFD700";
+    card4.style.color = "#FFD700";
 });
 
 card4.addEventListener("mouseleave", function() {
-  card4.style.color = "white";    
+    card4.style.color = "white";    
 })
 card5.addEventListener("mouseenter", function() {
-  card5.style.color = "#FFD700";
+    card5.style.color = "#FFD700";
 });
 
 card5.addEventListener("mouseleave", function() {
-  card5.style.color = "white";    
+    card5.style.color = "white";    
 })
 card6.addEventListener("mouseenter", function() {
-  card6.style.color = "#FFD700";
+    card6.style.color = "#FFD700";
 });
 
 card6.addEventListener("mouseleave", function() {
-  card6.style.color = "white";    
+    card6.style.color = "white";    
 })
 card7.addEventListener("mouseenter", function() {
-  card7.style.color = "#FFD700";
+    card7.style.color = "#FFD700";
 });
 
 card7.addEventListener("mouseleave", function() {
-  card7.style.color = "white";    
+    card7.style.color = "white";    
 })
 card3.addEventListener("mouseenter", function() {
-  card3.style.color = "#FFD700";
+    card3.style.color = "#FFD700";
 });
 
 card3.addEventListener("mouseleave", function() {
-  card3.style.color = "white";    
+    card3.style.color = "white";    
 })
 
 
@@ -274,8 +274,10 @@ card3.addEventListener("mouseleave", function() {
 let hamburger = document.querySelector('.hamburger')
 let navlink = document.querySelector('.navlinkaa')
 hamburger.addEventListener('click' , function(){
- navlink.classList.toggle('watch')
-})
+   navlink.classList.toggle('watch')
+  })
+
+
     
     
     let servese = [
